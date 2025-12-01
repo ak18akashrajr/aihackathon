@@ -1,0 +1,47 @@
+PROJECT STRUCTURE:  
+telecom_assistant/  
+├── app.py               # Main entry point to run the Streamlit app          
+├── requirements.txt     # Project dependencies      
+├── data/  
+│   ├── telecom.db               
+│   └── documents/               
+│       
+
+# SQLite database for telecom data  
+# Folder for knowledge base documents  
+├── service_plans.md  
+│       
+│       
+│       
+├── network_guide.md  
+├── billing_faq.md  
+└── technical_support.md  
+├── config/  
+│   └── config.py                
+├── agents/  
+│   ├── __init__.py  
+│   ├── billing_agents.py        
+│   ├── network_agents.py        
+│   ├── service_agents.py        
+# Configuration settings  
+# CrewAI implementation  
+# AutoGen implementation  
+# LangChain implementation  
+# LlamaIndex implementation  
+│   └── knowledge_agents.py      
+├── orchestration/  
+│   ├── __init__.py  
+│   ├── graph.py                 
+# LangGraph orchestration  
+│   └── state.py                 
+├── ui/  
+│   ├── __init__.py  
+│   └── streamlit_app.py         
+└── utils/  
+├── __init__.py  
+├── database.py              
+# State management  
+# Streamlit UI code  
+# Database utilities  
+└── document_loader.py       
+```

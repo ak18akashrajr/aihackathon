@@ -1,0 +1,22 @@
+
+# --- Orchestration (Core Brain) ---
+langgraph                   # For stateful multi-agent routing
+
+# --- Specialized Agent Frameworks ---
+crewai                      # Billing Agent (Role-playing teams)
+ag2                         # Network Troubleshooting (Conversational agents)
+langchain                   # Service Recommendation (Tool usage & Chains)
+llama-index                 # Knowledge Retrieval (RAG pipeline)
+
+# --- User Interface ---
+streamlit                   # The web interface
+
+# --- Dependencies & Utilities ---
+openai                      # Standard LLM provider (can be swapped if using local)
+langchain-openai            # OpenAI integration for LangChain
+langchain-community         # Community tools for LangChain
+llama-index-llms-openai     # OpenAI integration for LlamaIndex
+llama-index-vector-stores-chroma  # Vector storage for RAG (Recommended)
+chromadb                    # Local vector database for LlamaIndex
+python-dotenv               # For managing API keys securely
+pydantic                    # Data validation (Required by most AI libs)
